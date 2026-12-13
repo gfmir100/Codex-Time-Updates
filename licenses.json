@@ -1,7 +1,10 @@
 {
   "keys": {
     "c96db2b1fc3c213c37b47a722ad0972ce83c59faa420b6e70bddec4c4fc22be7": {
-      "created": "2026-12-12T08:33:37+00:00"
+      "created": "2026-12-12T08:33:37+00:00",
+      "features": [
+        "enchant"
+      ]
     },
     "9e1365984db7c1656ffae78d982f93da8add1c88cee66ef0937d6e058e7d51aa": {
       "created": "2026-12-12T13:27:44+00:00",
