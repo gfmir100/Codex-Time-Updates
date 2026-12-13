@@ -8,15 +8,24 @@
     },
     "9e1365984db7c1656ffae78d982f93da8add1c88cee66ef0937d6e058e7d51aa": {
       "created": "2026-12-12T13:27:44+00:00",
-      "days": 360
+      "days": 360,
+      "features": [
+        "enchant"
+      ]
     },
     "970e9e72c77f06e972ded8cdd9b81b2b48ad02a6f2956eb961ff7e81408cacb8": {
       "created": "2026-12-12T13:38:58+00:00",
-      "days": 3650
+      "days": 3650,
+      "features": [
+        "enchant"
+      ]
     },
     "a81512e0363e2e6ad2bf34fd84db5877f13fedfb4ca65a474cbf3de87157edba": {
       "created": "2026-12-12T18:43:20+00:00",
-      "days": 30
+      "days": 30,
+      "features": [
+        "enchant"
+      ]
     }
   },
   "revoked": []
