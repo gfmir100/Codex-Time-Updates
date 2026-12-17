@@ -26,6 +26,14 @@
       "features": [
         "enchant"
       ]
+    },
+    "557a09936e1fe695d3f9c35fc03db48ea78c59926512ac46f23c30734d85b62c": {
+      "created": "2026-12-17T23:19:25+00:00",
+      "days": 30
+    },
+    "5cbaa647eba57af933cc571a81f2f19b46c02aad991f03db8a23640577d0ffc2": {
+      "created": "2026-12-17T23:23:37+00:00",
+      "days": 30
     }
   },
   "revoked": []
